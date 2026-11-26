@@ -1,0 +1,1 @@
+{"customizations":{"vscode":{"extensions":["dbaeumer.vscode-eslint","esbenp.prettier-vscode"]}},"image":"mcr.microsoft.com/devcontainers/javascript-node:24","name":"my-agent","postCreateCommand":"node -v && npm -v"}

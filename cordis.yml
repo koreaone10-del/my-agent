@@ -1,0 +1,6 @@
+# ملاحظة: مسار الإضافة في هذا الملف يجب أن يكون مطلقاً داخل Codespace.
+# بعد إنشاء الـ Codespace، عدّل السطر التالي ليطابق مسار المستودع فيه،
+# مثال: /workspaces/my-agent/src/my-plugin.ts
+- insert:
+    - id: my-agent-hello
+      name: '/workspaces/my-agent/src/my-plugin.ts'

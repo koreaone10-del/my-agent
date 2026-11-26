@@ -1,0 +1,8 @@
+node_modules/
+.dsh/
+sessions/
+.credentials.yaml
+.env
+*.key
+*.pem
+dist/
